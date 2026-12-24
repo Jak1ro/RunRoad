@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --black: #020A21;
+    --bege: #E9DDBB;
+    --black-gray: #6C7180;
+    --gray: #6D6D6D;
+    --tooth-color: #D6D2C8;
+    --light-gray: #CCCED3;
+    --neprosto-beliy: #FFFAEC;
+    --meri: Merriweather;
+    --mont: Montserrat;
+}
+
+a {
+    text-decoration: none;
+}
+
+.wrapper {
+    margin: 0 auto;
+}
+
+header {
+    width: 100%;
+    height: 108px;
+    background-color: var(--black);
+}
+
+.wrapper.head {
+    padding: 40px 24px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.frst-div-head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logopedik {
+    width: 60px;
+    height: 56px;
+    fill: var(--bege);
+}
+
+.head-text {
+    margin-left: 8px;
+}
+
+.head-title1 {
+    font-family: var(--meri);
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 112.00000000000001%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: var(--bege);
+}
+
+.head-title2 {
+    font-family: var(--meri);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 112.00000000000001%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: var(--bege);
+}
+
+.burger-king {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+
+.burger-king::before {
+    position: absolute;
+    content: '';
+    width: 32px;
+    height: 2px;
+    background-color: var(--bege);
+    transform: translateY(-12px);
+    box-shadow: 0 12px var(--bege);
+}
+
+.burger-king::after {
+    position: absolute;
+    content: '';
+    width: 32px;
+    height: 2px;
+    background-color: var(--bege);
+    transform: translateY(12px);
+}
+
+/* HER  *//* HER  *//* HER  *//* HER  *//* HER  *//* HER  *//* HER  *//* HER  *//* HER  */
+
+.hero {
+    width: 100%;
+    background-image: 
+    linear-gradient(0deg, rgba(2, 10, 33, 0.5), rgba(2, 10, 33, 0.5)), linear-gradient(140.19deg, rgba(2, 10, 33, 0.7) 39.18%, rgba(2, 22, 78, 0.7) 55.35%), url(./assets/imgs/telka-and-sword.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.wrapper.hero  {
+    padding: 0 24px 28px;
+    position: relative;
+}
+
+h1 {
+    font-family: var(--meri);
+    font-weight: 700;
+    font-size: 2.35rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #E9DDBB66;
+    text-align: center;
+}
+
+h2 {
+    font-family: var(--meri);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #E9DDBB66;
+    margin-top: 8px;
+}
+
+.meri {
+    font-family: var(--meri);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 112.00000000000001%;
+    letter-spacing: 0%;
+    color: var(--bege);
+    margin-top: 32px;
+}
+
+.slogun {
+    margin-top: 20px;
+    width: 188px;
+}
+
+.mont {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 112.00000000000001%;
+    letter-spacing: 0%;
+    color: var(--bege);
+}
+
+.kolya-1 {
+    background-image: url(./assets/imgs/glavhero.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 255px;
+    height: 309px;
+    position: absolute;
+    top: 178px;
+    right: 0;
+}
+
+.consult {
+    display: inline-block;
+    width: 100%;
+    height: 42px;
+    color: #000000;
+    background-color: var(--bege);
+    border: 1px solid var(--gray);
+    font-family: var(--meri);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 190%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 172px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.connect {
+    display: inline-block;
+    width: 100%;
+    height: 42px;
+    color: var(--bege);
+    background-color: var(--black);
+    border: 1px solid var(--bege);
+    font-family: var(--meri);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 180%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 12px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.btn-sosalki {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.bege-tg {
+    width: 40px;
+    height: 40px;
+    fill: var(--bege);
+}
+
+.bege-wasup {
+    width: 40px;
+    height: 40px;
+    fill: var(--bege);
+}
+
+.bege-inst {
+    width: 40px;
+    height: 40px;
+    fill: var(--bege);
+}
+
+.vieboni {
+    width: 100%;
+    height: 108px;
+    background-color: var(--black);
+    border: 1px solid var(--bege);
+    font-family: var(--meri);
+    margin-top: 28px;
+    border-radius: 8px;
+    display: flex;
+}
+
+.vieboni .counters:not(:last-child) {
+    border-right: 2px solid transparent;
+    border-image: linear-gradient(
+    to bottom, 
+    rgba(255, 255, 255, 0) 0%, 
+    rgba(255, 255, 255, 0.6) 50%, 
+    rgba(255, 255, 255, 0) 100%);
+    border-image-slice: 1;
+}
+
+
+.counters {
+    width: calc(100% / 3 - 2px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.count-b {
+    font-family: var(--meri);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: var(--bege);
+    text-align: center;
+}
+
+.count-p {
+    font-family: var(--mont);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--bege);
+}
